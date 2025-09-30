@@ -1,0 +1,260 @@
+*{
+  margin: 0;
+  padding: 0;
+   
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  
+}
+body {
+  font-family: 'Poppins', sans-serif;
+
+}
+h1, h2, h3, h4, h5 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;  /* super thick like your example */
+  letter-spacing: 1px; /* optional, makes it cleaner */
+}
+@keyframes hideAndDisplay {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+#name span{
+  opacity: 0;
+  display: inline-block;
+  animation: hideAndDisplay 0.5s  forwards;
+}
+#color{
+  color: rgb(255, 0, 0,0.6);
+  
+  
+}
+#underline{
+  /* text-decoration: red underline; */
+  border-bottom: 2px solid rgb(255, 0, 0,0.8);
+}
+
+
+
+/* h1, h2 {
+  font-family: 'Poppins', sans-serif;
+} */
+.hero-sec a{
+  color: white;
+}
+.card-cont ul li{
+  color: rgb(67, 65, 65);
+}
+#text{
+  /* opacity: 0.9; */
+ color: rgb(225, 222, 222);
+}
+#text2,.contact-container-right p, .contact-container-left p{
+  color: rgb(48, 48, 48);
+}
+.heading-container h5{
+  color: rgb(179, 31, 31);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.heading-container{
+  margin-top: 30vh;
+  display: flex;
+   flex-direction: column;
+  justify-content: center;
+  /* align-items: center; */
+  gap: 1.5vh;
+  /* text-align: center; */
+  max-width: 750px;
+  
+
+}
+.heading-container h1{
+  font-size: 3rem;
+ 
+}
+.hero-sec{
+  color:white;
+  background-image: url(hero.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* background-attachment: fixed; */
+ width: 100%;
+  height: 100vh;
+  padding: 2vh 10vw;
+
+}
+.about-section{
+  display: flex;
+  /* min-height: 100vh; */
+  padding: 10vh 10vw;
+  gap: 1vw;
+  background-color: #ebf4fa;
+  
+}
+.about-img-cont{
+  width: 700px;
+  
+}
+#about-img{
+  border: 10px solid rgb(255, 255, 255);
+  border-radius: 10px;
+}
+.about-contact{
+  display: flex;
+  gap: 10vw;
+ 
+
+}
+
+.about-download-cv{
+  margin-top: 2vh;
+}
+.resume-section{
+  padding: 0vh 10vw 5vh 10vw;
+   /* background-color: #111b15; */
+   /* background-color: #1c1c1c; */
+   background-color: #ebf4fa;
+   
+}
+
+
+.card-cont{
+  /* border: 0.05px solid rgb(221, 42, 42); */
+  margin-right: 2vw;
+  padding: 20px 5px;
+
+   border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+  transition: 0.3s ease-in-out;
+}
+
+.card-cont h5{
+   color: rgb(47, 46, 46);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.card-cont li{
+  font-weight: 350;
+}
+.card-cont:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  /* transform: translateX(5px); */
+}
+.project-section{
+  padding: 5vh 10vw ;
+     background-color: #ebf4fa;
+     /* height: 100vh; */
+     display: flex;
+     flex-direction: column;
+     gap: 2vw;
+     /* background-image: url(tex2.jpg);
+     background-attachment: fixed;
+     background-position: center;
+     background-repeat: no-repeat;
+     background-size: cover;
+     */
+
+
+}
+.projects-card{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5vw;
+  justify-content: center;
+}
+.card{
+   transition: 0.3s ease-in-out;
+   border-radius: 20px;
+   
+}
+.card:hover{
+   transform: translateY(-5px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+
+  
+  
+}
+.card-img-top{
+  border-radius: 20px 20px 0px 0px;
+}
+.contact-sec{
+  /* min-height: 100vh; */
+  padding: 5vh 10vw;
+  display: flex;
+  flex-direction: column;
+  gap: 5vh;
+  /* color: white; */
+  /* background-color: #020a12; */
+     /* background-color: #1c1c1c; */
+     background-color: #ebf4fa;
+
+}
+.social-icon{
+  display: flex;
+  gap: 2vw;
+}
+.social-icon a i{
+font-size: 2rem;
+color: rgb(74, 170, 112);
+}
+#email-p{
+  font-size: 0.8rem;
+}
+
+
+@media(max-width:1290px){
+  .heading-container{
+    max-width:600px;
+  }
+}
+
+
+@media(max-width:1045px){
+  .heading-container{
+    max-width:500px;
+  }
+
+}
+
+@media(max-width:582px){
+  .heading-container h1{
+    font-size: 2rem;
+  }
+
+}
+
+@media(max-width:780px){
+  .about-section{
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+  }
+  .about-img-cont{
+  width: 400px;
+  
+}
+}
+@media(max-width:640px){
+  .about-img-cont{
+  max-width: 300px;
+  
+}
+
+}
+
+@media(max-width:407px){
+  .heading-container h1{
+    font-size: 1.6rem;
+  }
+
+}
+
+
+
+
+
